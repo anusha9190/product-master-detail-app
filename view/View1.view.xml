@@ -1,0 +1,58 @@
+<mvc:View
+    controllerName="project1.com.anusha.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <App>
+        <pages>
+            <Page title="Product Master Data">
+                <content>
+                    <VBox class="sapUiMediumMargin" width="100%">
+
+                        <Title text="Product Master data" level="H2"/>
+
+                    
+                        <MenuButton
+                            text="Select Grocery Items"
+                            type="Emphasized">
+
+                            <menu>
+                                <Menu itemSelected="onItemSelect">
+                                    <MenuItem text="Wheat Flour" />
+                                    <MenuItem text="Sugar" />
+                                    <MenuItem text="Salt" />
+                                    <MenuItem text="Milk" />
+                                    <MenuItem text="Eggs" />
+                                    <MenuItem text="Cooking Oil" />
+                                    <MenuItem text="Tomatoes" />
+                                    <MenuItem text="Onions" />
+                                    <MenuItem text="Potatoes" />
+                                </Menu>
+                            </menu>
+
+                        </MenuButton>
+
+                        
+                        <VBox class="sapUiMediumMarginTop">
+
+                            <Title text="Product Details" level="H3"/>
+
+                            <Text id="productName" text="Select a product to see details"/>
+                            <Text id="productId"/>
+                            <Text id="productCategory"/>
+                            <Text id="productPrice"/>
+                            <Text id="productQty"/>
+                            <Text id="productWarehouse"/>
+                            <Text id="productSupplier"/>
+                            <Text id="productExpiry"/>
+                            <Text id="productStock"/>
+
+                        </VBox>
+
+                    </VBox>
+                </content>
+            </Page>
+        </pages>
+    </App>
+
+</mvc:View>

@@ -1,0 +1,30 @@
+<mvc:View
+    controllerName="project1.com.anusha.project1.controller.App"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core">
+
+    <App id="app">
+        <pages>
+            <Page title="Product Master data">
+                <content>
+                    <Select width="250px">
+                        <items>
+                            <core:Item key="1" text="Rice" />
+                            <core:Item key="2" text="Wheat Flour" />
+                            <core:Item key="3" text="Sugar" />
+                            <core:Item key="4" text="Salt" />
+                            <core:Item key="5" text="Milk" />
+                            <core:Item key="6" text="Eggs" />
+                            <core:Item key="7" text="Bread" />
+                            <core:Item key="8" text="Cooking Oil" />
+                            <core:Item key="9" text="Tea Powder" />
+                            <core:Item key="10" text="Coffee" />
+                        </items>
+                    </Select>
+                </content>
+            </Page>
+        </pages>
+    </App>
+
+</mvc:View>
